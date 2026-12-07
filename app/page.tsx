@@ -1,12 +1,6 @@
-import RecipeCard from "@/app/components/RecipeCard";
+import RecipeGrid from "@/app/components/RecipeGrid";
 import { recipes } from "@/app/data/recipes";
 
 export default function Home() {
-  return (
-    <section className="recipe-grid">
-      {recipes.map((recipe) => (
-        <RecipeCard key={recipe.id} recipe={recipe} />
-      ))}
-    </section>
-  );
+  return <RecipeGrid recipes={recipes} />;
 }

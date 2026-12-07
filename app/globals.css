@@ -52,3 +52,7 @@ a {
 .brand { font-weight: 700; font-size: 1.25rem; }
 .recipe-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; padding: 24px; }
 .recipe-card { border: 1px solid #ddd; border-radius: 8px; padding: 16px; }
+.recipe-card { display: block; color: inherit; text-decoration: none; }
+.search { width: 100%; max-width: 420px; padding: 8px 12px; margin: 24px 24px 0; display: block; }
+.detail { padding: 24px; }
+.empty { padding: 24px; }
