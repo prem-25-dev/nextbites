@@ -3,8 +3,8 @@ import "./globals.css";
 import NavBar from "@/app/components/NavBar";
 
 export const metadata: Metadata = {
-  title: "NextBites",
-  description: "Recipes, served fresh.",
+  title: "NextBites · Quick recipes you'll actually cook",
+  description: "A tiny recipe app built with Next.js. Find a dish, see the steps, start cooking.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

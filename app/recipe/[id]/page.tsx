@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import { getRecipe, recipes } from "@/app/data/recipes";
 
 export function generateStaticParams() {
@@ -9,7 +10,7 @@ export default async function RecipePage({ params }: { params: Promise<{ id: str
   const recipe = getRecipe(Number(id));
 
   if (!recipe) {
-    return <p>Recipe not found.</p>;
+    notFound();
   }
 
   return (
